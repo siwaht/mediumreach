@@ -170,20 +170,20 @@ const ContactForm = () => {
                   className="text-2xl sm:text-3xl font-extrabold mb-4 sm:mb-6 relative z-10"
                   data-testid="text-contact-title"
                 >
-                  Let's Build Your AI Agent
+                  Let's Build Your AI
                 </h2>
                 <p
                   className="mb-6 sm:mb-8 opacity-95 leading-relaxed text-sm sm:text-base relative z-10"
                   data-testid="text-contact-description"
                 >
-                  Stop losing customers to slow replies and missed calls. Tell us about your business and we'll get back to you within 24 hours to book a free strategy call.
+                  Stop losing customers to slow replies and missed calls, and put your data and images to work. Tell us about your business and we'll get back to you within 24 hours to book a free strategy call.
                 </p>
 
                 <ul className="space-y-2 mb-6 sm:mb-8 relative z-10 text-sm sm:text-base" data-testid="contact-benefits">
                   {[
                     'Free, no-obligation strategy call',
-                    'A clear plan and quote for your agent',
-                    'Typical launch in about 5 working days',
+                    'A clear plan and quote for your project',
+                    'Messaging and voice agents live in about 5 working days',
                   ].map((item) => (
                     <li key={item} className="flex items-center">
                       <CheckCircle className="h-4 w-4 mr-2 flex-shrink-0 text-green-300" aria-hidden="true" />
@@ -332,7 +332,7 @@ const ContactForm = () => {
                         disabled={isSubmitting}
                         className="w-full px-3 sm:px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent outline-none transition-all duration-300 resize-none disabled:bg-gray-100 disabled:cursor-not-allowed hover:border-gray-400"
                         required
-                        placeholder="E.g. We get 200+ WhatsApp messages a day and want an agent to answer FAQs and book appointments."
+                        placeholder="E.g. We get 200+ WhatsApp and Instagram messages a day and want an agent to answer and book, plus a dashboard of what customers ask for."
                         data-testid="input-message"
                       ></textarea>
                     </div>

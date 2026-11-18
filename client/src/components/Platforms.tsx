@@ -1,58 +1,81 @@
 import React from 'react';
-import { Phone, Instagram, Zap, Settings } from 'lucide-react';
+import { MessageCircle, Phone, BarChart3, ScanEye, Zap, Settings } from 'lucide-react';
 import { motion } from 'framer-motion';
 
-const platforms = [
+const services = [
   {
-    name: 'WhatsApp AI Agents',
-    icon: (
-      <svg className="h-8 w-8" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
-      </svg>
-    ),
-    description: 'Answer questions, share catalogues, take bookings and payments, and send follow-ups on the WhatsApp Business Platform, in your brand\'s voice.',
+    name: 'Messaging AI Agents',
+    icon: <MessageCircle className="h-8 w-8" />,
+    description:
+      'Personal, one-to-one conversations with every customer on the apps they already use. One agent remembers each customer across every channel.',
+    channels: ['WhatsApp', 'Instagram', 'Messenger', 'Telegram', 'RCS & SMS', 'Website chat'],
+    points: [
+      'Replies in seconds to DMs, comments, and story replies',
+      'Personalised follow-ups, reminders, and opt-in campaigns',
+      'In-chat catalogues, bookings, and payments',
+      'Understands voice notes, photos, and documents customers send',
+    ],
     color: 'bg-green-500',
-    textColor: 'text-green-500'
-  },
-  {
-    name: 'Telegram AI Agents',
-    icon: (
-      <svg className="h-8 w-8" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
-      </svg>
-    ),
-    description: 'Support, onboarding, and community agents for Telegram chats and groups that handle many conversations at once without a queue.',
-    color: 'bg-blue-500',
-    textColor: 'text-blue-500'
-  },
-  {
-    name: 'Instagram AI Agents',
-    icon: <Instagram className="h-8 w-8" />,
-    description: 'Reply to DMs, story replies, and comments within seconds, qualify leads, and hand hot prospects to your sales team.',
-    color: 'bg-purple-500',
-    textColor: 'text-purple-500'
+    textColor: 'text-green-600',
   },
   {
     name: 'Voice AI Agents',
     icon: <Phone className="h-8 w-8" />,
-    description: 'Natural-sounding agents that answer and make calls, book appointments, take orders, and transfer to a person when needed.',
+    description:
+      'Natural, real-time voice agents that answer and make calls, then follow up by message so nothing gets lost between a call and a chat.',
+    channels: ['Phone lines', 'WhatsApp calls', 'Web voice', 'Call + message'],
+    points: [
+      'Inbound reception, bookings, and order taking, 24/7',
+      'Outbound reminders, lead follow-up, and surveys',
+      'Handles interruptions and switches languages mid-call',
+      'Sends a WhatsApp or SMS summary after every call',
+    ],
     color: 'bg-indigo-500',
-    textColor: 'text-indigo-500'
+    textColor: 'text-indigo-600',
   },
   {
-    name: 'Workflow Automation Agents',
-    icon: <Zap className="h-8 w-8" />,
-    description: 'Agents that work in the background: updating your CRM, chasing leads, sending reminders, and routing tasks between your tools.',
+    name: 'Data & Analytics for AI',
+    icon: <BarChart3 className="h-8 w-8" />,
+    description:
+      'Most AI projects fail on messy data. We get your data AI-ready and turn every conversation and record into answers you can act on.',
+    channels: ['AI-ready data', 'Knowledge bases', 'Ask-your-data', 'Conversation insights'],
+    points: [
+      'Clean, structure, and connect data from your CRM, files, and tools',
+      'Private knowledge bases (RAG) so agents answer from your facts',
+      'Ask questions about your business in plain language and get charts back',
+      'Intent, sentiment, and lead trends across every chat and call',
+    ],
     color: 'bg-orange-500',
-    textColor: 'text-orange-500'
+    textColor: 'text-orange-600',
+  },
+  {
+    name: 'Vision AI',
+    icon: <ScanEye className="h-8 w-8" />,
+    description:
+      'AI that reads documents, understands images, and watches video, then takes the next step: raising a ticket, updating a record, or alerting your team.',
+    channels: ['Document AI', 'Image understanding', 'Video analytics', 'Visual inspection'],
+    points: [
+      'Extract data from invoices, IDs, receipts, and forms',
+      'Visual product search and damage or claim photo checks',
+      'Camera analytics for footfall, queues, and safety alerts',
+      'Quality and defect checks on products and stock',
+    ],
+    color: 'bg-pink-500',
+    textColor: 'text-pink-600',
+  },
+];
+
+const extras = [
+  {
+    name: 'Workflow Automation Agents',
+    icon: Zap,
+    description: 'Background agents that update your CRM, chase leads, and route tasks between your tools.',
   },
   {
     name: 'Custom AI Agents',
-    icon: <Settings className="h-8 w-8" />,
-    description: 'Website chat, internal knowledge assistants, or a process unique to your business. We design and build the agent around how you work.',
-    color: 'bg-teal-500',
-    textColor: 'text-teal-500'
-  }
+    icon: Settings,
+    description: 'Internal assistants or a process unique to your business, designed around how you work.',
+  },
 ];
 
 const Platforms = () => {
@@ -70,50 +93,91 @@ const Platforms = () => {
             className="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-4 sm:mb-6 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent"
             data-testid="text-platforms-title"
           >
-            AI Agents for Every Channel Your Customers Use
+            AI for Messaging, Voice, Data, and Vision
           </h2>
           <p 
             className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto px-4 sm:px-0"
             data-testid="text-platforms-description"
           >
-            One agent, one knowledge base, every channel. Conversations and customer details stay in sync wherever people reach you.
+            Agents that talk to your customers on every channel, see what they send, and learn from your data. One knowledge base and one customer history behind all of it.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 max-w-6xl mx-auto">
-          {platforms.map((platform, index) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 max-w-6xl mx-auto">
+          {services.map((service, index) => (
             <motion.article
-              key={platform.name}
+              key={service.name}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="group bg-white rounded-2xl p-5 sm:p-6 shadow-xl hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-transparent hover:-translate-y-1 relative overflow-hidden"
+              className="group bg-white rounded-2xl p-5 sm:p-7 shadow-xl hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-transparent hover:-translate-y-1 relative overflow-hidden"
               data-testid={`platform-card-${index}`}
               aria-labelledby={`platform-title-${index}`}
             >
-              <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-blue-500/5 to-purple-500/5 rounded-full -mr-12 -mt-12 group-hover:scale-150 transition-transform duration-500"></div>
-              <div 
-                className={`${platform.color} w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center text-white mb-4 sm:mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300 relative z-10`}
-                aria-hidden="true"
-              >
-                {platform.icon}
+              <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-blue-500/5 to-purple-500/5 rounded-full -mr-12 -mt-12 group-hover:scale-150 transition-transform duration-500" aria-hidden="true"></div>
+              <div className="flex items-center gap-4 mb-4 relative z-10">
+                <div 
+                  className={`${service.color} w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center text-white shadow-lg group-hover:scale-110 transition-transform duration-300 flex-shrink-0`}
+                  aria-hidden="true"
+                >
+                  {service.icon}
+                </div>
+                <h3 
+                  id={`platform-title-${index}`}
+                  className={`text-lg sm:text-xl font-bold ${service.textColor}`}
+                  data-testid={`text-platform-title-${index}`}
+                >
+                  {service.name}
+                </h3>
               </div>
-              <h3 
-                id={`platform-title-${index}`}
-                className={`text-lg sm:text-xl font-bold mb-2 sm:mb-3 ${platform.textColor} group-hover:scale-105 transition-transform duration-300 origin-left relative z-10`}
-                data-testid={`text-platform-title-${index}`}
-              >
-                {platform.name}
-              </h3>
               <p 
-                className="text-sm sm:text-base text-gray-600 leading-relaxed relative z-10"
+                className="text-sm sm:text-base text-gray-600 leading-relaxed mb-4 relative z-10"
                 data-testid={`text-platform-description-${index}`}
               >
-                {platform.description}
+                {service.description}
               </p>
+              <ul className="flex flex-wrap gap-2 mb-4 relative z-10" aria-label={`${service.name} channels and capabilities`}>
+                {service.channels.map((channel) => (
+                  <li
+                    key={channel}
+                    className="text-xs font-medium text-gray-700 bg-gray-100 rounded-full px-3 py-1"
+                  >
+                    {channel}
+                  </li>
+                ))}
+              </ul>
+              <ul className="space-y-2 relative z-10">
+                {service.points.map((point) => (
+                  <li key={point} className="flex items-start text-sm sm:text-base text-gray-600">
+                    <span className={`${service.color} w-1.5 h-1.5 rounded-full mt-2 mr-3 flex-shrink-0`} aria-hidden="true"></span>
+                    {point}
+                  </li>
+                ))}
+              </ul>
             </motion.article>
           ))}
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 max-w-6xl mx-auto mt-6 sm:mt-8">
+          {extras.map((extra) => {
+            const Icon = extra.icon;
+            return (
+              <div
+                key={extra.name}
+                className="flex items-start gap-4 bg-white rounded-2xl p-5 shadow-md border border-gray-100"
+                data-testid={`platform-extra-${extra.name.toLowerCase().replace(/\s+/g, '-')}`}
+              >
+                <div className="bg-gradient-to-br from-blue-500 to-purple-500 w-10 h-10 rounded-xl flex items-center justify-center text-white flex-shrink-0" aria-hidden="true">
+                  <Icon className="h-5 w-5" />
+                </div>
+                <div>
+                  <h3 className="font-bold text-gray-800 mb-1">{extra.name}</h3>
+                  <p className="text-sm text-gray-600 leading-relaxed">{extra.description}</p>
+                </div>
+              </div>
+            );
+          })}
         </div>
       </div>
     </section>

@@ -12,28 +12,28 @@ const industries = [
   {
     icon: ShoppingCart,
     title: 'E-commerce & Retail',
-    solutions: ['Order tracking and returns', 'Product recommendations and upsells', 'Abandoned cart follow-ups'],
+    solutions: ['Order tracking and returns', 'Product recommendations and upsells', 'Abandoned cart follow-ups', 'Visual search from customer photos'],
     color: 'bg-purple-500',
     lightColor: 'from-purple-100 to-pink-100'
   },
   {
     icon: Heart,
     title: 'Healthcare',
-    solutions: ['Appointment booking and rescheduling', 'Patient FAQs and intake forms', 'Reminders that reduce no-shows'],
+    solutions: ['Appointment booking and rescheduling', 'Patient FAQs and intake forms', 'Reminders that reduce no-shows', 'Scanning intake forms and insurance cards'],
     color: 'bg-red-500',
     lightColor: 'from-red-100 to-pink-100'
   },
   {
     icon: Home,
     title: 'Real Estate',
-    solutions: ['Instant lead qualification', 'Viewing bookings synced to your calendar', 'Property details any time of day'],
+    solutions: ['Instant lead qualification', 'Viewing bookings synced to your calendar', 'Property details any time of day', 'Lead and enquiry trend reports'],
     color: 'bg-blue-500',
     lightColor: 'from-blue-100 to-cyan-100'
   },
   {
     icon: UtensilsCrossed,
     title: 'Restaurants & Hospitality',
-    solutions: ['Reservations by chat or phone', 'Menu, allergen, and opening-hours questions', 'Takeaway and delivery orders'],
+    solutions: ['Reservations by chat or phone', 'Menu, allergen, and opening-hours questions', 'Takeaway and delivery orders', 'Review and feedback sentiment insights'],
     color: 'bg-orange-500',
     lightColor: 'from-orange-100 to-yellow-100'
   },

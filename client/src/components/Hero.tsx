@@ -12,8 +12,8 @@ const messages: ChatMessage[] = [
 ];
 
 const highlights = [
-  'Live in about 5 working days',
-  'Smooth handoff to your team',
+  'Messaging, voice, data, and vision in one team',
+  'Smooth handoff to your people',
   'Connects to your CRM and calendar',
 ];
 
@@ -38,14 +38,14 @@ const Hero = memo(() => {
               className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-4 sm:mb-6 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent animate-gradient bg-300% slide-up"
               data-testid="text-hero-title"
             >
-              AI Agents That Answer, Book, and Sell for You
+              AI Agents That Talk, Listen, and See for Your Business
             </h1>
             <p 
               className="text-base sm:text-lg md:text-xl text-gray-600 mb-6 sm:mb-8 leading-relaxed max-w-2xl mx-auto md:mx-0 slide-up"
               data-testid="text-hero-description"
               style={{ animationDelay: '0.1s' }}
             >
-              MediumReach designs, builds, and manages custom AI agents for WhatsApp, Instagram, Telegram, your website, and phone calls. They reply in seconds, book appointments, qualify leads, and update your systems, around the clock.
+              MediumReach builds and manages AI for personal messaging on WhatsApp, Instagram, Messenger, and Telegram, voice agents that call and message, AI-ready data and analytics, and vision AI that reads documents, images, and video.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center md:justify-start">
               <a 

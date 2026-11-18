@@ -78,7 +78,7 @@ const Footer = () => {
               className="text-sm sm:text-base text-gray-400 max-w-md"
               data-testid="text-footer-description"
             >
-              An AI agent agency. We design, build, and manage custom AI agents for WhatsApp, Instagram, Telegram, websites, and phone calls.
+              An AI agency. We build and manage AI for personal messaging on WhatsApp, Instagram, Messenger, and Telegram, voice calling agents, data and analytics for AI, and vision AI.
             </p>
           </div>
           
@@ -197,10 +197,12 @@ const Footer = () => {
             <div className="space-y-4 sm:space-y-6">
               <section>
                 <h3 className="text-lg sm:text-xl font-semibold mb-2 sm:mb-3">1. Data Collection</h3>
-                <p className="text-sm sm:text-base text-gray-600 mb-2">To operate and train your custom AI agents, we collect and process the following data related to your business and your customers' interactions:</p>
+                <p className="text-sm sm:text-base text-gray-600 mb-2">To operate and train your AI agents and services, we collect and process the following data related to your business and your customers' interactions:</p>
                 <ul className="list-disc ml-5 sm:ml-6 mt-2 text-sm sm:text-base text-gray-600 space-y-2">
                   <li><strong>Contact Form Data:</strong> The name, email, company, and message you submit through this website.</li>
-                  <li><strong>Interaction Data:</strong> Text messages, chat conversations, and voice recordings or transcripts from conversations with your AI agent.</li>
+                  <li><strong>Interaction Data:</strong> Text messages, chat conversations, and voice recordings or transcripts from conversations with your AI agent on messaging channels and phone calls.</li>
+                  <li><strong>Business Data:</strong> Records, documents, and files you connect or share so we can prepare them for AI, build knowledge bases, and produce analytics.</li>
+                  <li><strong>Visual Data:</strong> Images, scanned documents, and video that you or your customers provide for vision AI processing.</li>
                   <li><strong>User Data:</strong> User preferences and interaction history to improve performance.</li>
                   <li><strong>Technical Data:</strong> Information necessary for service operation, such as logs and API call data.</li>
                 </ul>
@@ -212,6 +214,8 @@ const Footer = () => {
                 <ul className="list-disc ml-5 sm:ml-6 mt-2 text-sm sm:text-base text-gray-600 space-y-2">
                   <li><strong>Large Language Models (LLMs):</strong> To understand customer messages and generate accurate replies based on your business knowledge.</li>
                   <li><strong>Voice Recognition & Synthesis:</strong> To manage voice-based interactions effectively.</li>
+                  <li><strong>Vision Models:</strong> To read documents and understand images and video you choose to process.</li>
+                  <li><strong>Analytics:</strong> To summarise conversations and business data into reports and insights for you.</li>
                   <li><strong>Knowledge Retrieval:</strong> To answer from the documents and data you provide, so responses reflect your policies and products.</li>
                   <li><strong>Third-Party AI Providers:</strong> We use the business services of established AI, voice, and messaging providers to run your agent. We select services that do not use your data to train their public models.</li>
                 </ul>
@@ -243,7 +247,7 @@ const Footer = () => {
                 <h3 className="text-lg sm:text-xl font-semibold mb-2 sm:mb-3">5. Data Retention</h3>
                 <p className="text-sm sm:text-base text-gray-600 mb-2">We retain data only for as long as it is necessary for the following purposes:</p>
                 <ul className="list-disc ml-5 sm:ml-6 mt-2 text-sm sm:text-base text-gray-600 space-y-2">
-                  <li><strong>Service Improvement:</strong> Enhancing the performance and accuracy of your AI agent.</li>
+                  <li><strong>Service Improvement:</strong> Enhancing the performance and accuracy of your AI agents and services.</li>
                   <li><strong>Legal & Compliance:</strong> Fulfilling our legal and contractual obligations.</li>
                   <li><strong>Quality Assurance & Support:</strong> Assisting with user support and maintaining service quality.</li>
                 </ul>

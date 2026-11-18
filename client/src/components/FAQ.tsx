@@ -5,7 +5,23 @@ import { CONTACT_SECTION_ID } from '../lib/constants';
 const faqs = [
   {
     question: "How long does setup take?",
-    answer: "Most agents go live in about 5 working days. That covers a discovery call, building and training the agent on your business, connecting your tools, and a testing round where you approve real conversations before launch. Larger projects with several channels or custom integrations can take longer, and we'll give you a clear timeline up front."
+    answer: "Most messaging and voice agents go live in about 5 working days. That covers a discovery call, building and training the agent on your business, connecting your tools, and a testing round where you approve real conversations before launch. Data and vision AI projects, or setups with several channels and custom integrations, usually take longer, and we'll give you a clear timeline up front."
+  },
+  {
+    question: "Which messaging channels do you support?",
+    answer: "WhatsApp, Instagram DMs and comments, Facebook Messenger, Telegram, RCS and SMS, and live chat on your website. One agent can run across all of them with a shared knowledge base, so a customer who messages on Instagram and later on WhatsApp is recognised as the same person."
+  },
+  {
+    question: "Are AI agents still allowed on WhatsApp?",
+    answer: "Yes. Since January 2026, Meta's WhatsApp Business terms bar general-purpose AI assistants (ChatGPT-style bots) as a product. Agents that serve your own customers, such as support, sales, bookings, and order updates, are allowed. We build every WhatsApp agent around your business use case and follow Meta's opt-in and messaging rules."
+  },
+  {
+    question: "What does 'data and analytics for AI' involve?",
+    answer: "We clean, organise, and connect the data in your CRM, spreadsheets, documents, and tools so AI can use it reliably. That powers private knowledge bases your agents answer from, dashboards you can question in plain language, and reports on what customers ask for, how they feel, and where leads come from."
+  },
+  {
+    question: "What can vision AI do for my business?",
+    answer: "Vision AI reads and understands images, documents, and video. Typical uses are pulling data from invoices, receipts, IDs, and forms, checking product or damage photos that customers send by chat, visual product search, and camera analytics for footfall, queues, stock, or safety. Results feed straight into your systems or alert your team."
   },
   {
     question: "What can an AI agent actually do for my business?",

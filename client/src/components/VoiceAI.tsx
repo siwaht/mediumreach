@@ -6,10 +6,11 @@ import { Mic, Phone, CheckCircle } from 'lucide-react';
 const BAR_PEAKS = [28, 44, 36, 56, 32, 48, 60, 38, 52, 30, 46, 34];
 
 const voiceFeatures = [
-  { id: 'inbound-outbound', text: 'Answers inbound calls and makes outbound calls' },
-  { id: 'ai-conversation', text: 'Natural, low-latency conversation that handles interruptions' },
+  { id: 'inbound-outbound', text: 'Answers inbound calls and makes outbound calls, including WhatsApp calls' },
+  { id: 'ai-conversation', text: 'Real-time, natural conversation that handles interruptions and switches language' },
   { id: 'crm-integration', text: 'Books into your calendar and updates your CRM during the call' },
-  { id: 'human-transfer', text: 'Transfers to your team with a call summary when needed' },
+  { id: 'call-to-message', text: 'Follows up by WhatsApp or SMS with a summary, link, or confirmation' },
+  { id: 'human-transfer', text: 'Transfers to your team with the full call context when needed' },
 ];
 
 const VoiceAI = () => {
@@ -54,7 +55,8 @@ const VoiceAI = () => {
               >
                 Your voice agent picks up every call, day or night. It answers questions,
                 qualifies callers, books appointments, and follows up on leads in a natural voice
-                that fits your brand.
+                that fits your brand. Then it carries the conversation on by message, so the call
+                and the chat are one customer history.
               </p>
 
               <ul className="space-y-2 sm:space-y-3 mb-4 sm:mb-6">

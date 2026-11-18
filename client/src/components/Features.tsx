@@ -12,44 +12,44 @@ import {
 const features = [
   {
     icon: BookOpen,
-    title: 'Trained on Your Business',
+    title: 'Trained on Your Data',
     description:
-      'Your agent answers from your own documents, website, product data, and policies, so replies stay accurate and on-brand.',
+      'Your AI works from your own documents, website, product data, and policies, organised into a private knowledge base so answers stay accurate and on-brand.',
     color: 'from-blue-500 to-cyan-500',
   },
   {
     icon: Plug,
     title: 'Takes Real Actions',
     description:
-      'Beyond answering questions, it books appointments, creates CRM records, checks orders, and triggers workflows through your existing tools.',
+      'Beyond answering questions, it books appointments, creates CRM records, checks orders, files what it reads from documents and images, and triggers workflows in your tools.',
     color: 'from-purple-500 to-pink-500',
   },
   {
     icon: Users,
-    title: 'Human Handoff Built In',
+    title: 'One Customer History',
     description:
-      'When a conversation needs a person, the agent passes it to your team with the full context, so customers never repeat themselves.',
+      'Chats, calls, and photos from WhatsApp, Instagram, Messenger, Telegram, and phone sit in one history. When a person needs to step in, they get the full context.',
     color: 'from-orange-500 to-red-500',
   },
   {
     icon: ShieldCheck,
     title: 'Guardrails and Privacy',
     description:
-      'Clear rules on what the agent can and cannot say or do, encrypted data handling, and access limited to the systems it needs.',
+      'Clear rules on what the AI can and cannot say or do, encrypted data handling, platform-compliant messaging, and access limited to the systems it needs.',
     color: 'from-green-500 to-emerald-500',
   },
   {
     icon: BarChart3,
-    title: 'Reporting and Ongoing Tuning',
+    title: 'Analytics and Ongoing Tuning',
     description:
-      'See conversation volumes, resolution rates, and leads captured. We review performance and keep improving your agent after launch.',
+      'See resolution rates, leads, customer sentiment, and top questions across every channel. We review performance and keep improving after launch.',
     color: 'from-indigo-500 to-purple-500',
   },
   {
     icon: Languages,
     title: 'Speaks Your Customers\u2019 Language',
     description:
-      'Agents detect and reply in your customers\u2019 language across text and voice, so you can serve new markets without new hires.',
+      'Agents detect and reply in your customers\u2019 language across text and voice, even switching mid-conversation, so you can serve new markets without new hires.',
     color: 'from-teal-500 to-cyan-500',
   },
 ];
@@ -69,13 +69,13 @@ const Features: React.FC = () => {
             className="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-4 sm:mb-6 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent"
             data-testid="text-features-title"
           >
-            What Every MediumReach Agent Includes
+            What Every MediumReach Solution Includes
           </h2>
           <p
             className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto px-4 sm:px-0 leading-relaxed"
             data-testid="text-features-description"
           >
-            We build production-ready agents, not demo bots. Each one is set up, connected, and looked after by our team.
+            We build production-ready AI, not demos. Messaging, voice, data, and vision projects are all set up, connected, and looked after by our team.
           </p>
         </div>
 

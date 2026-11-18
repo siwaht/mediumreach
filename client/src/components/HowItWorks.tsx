@@ -13,28 +13,28 @@ const steps = [
     number: '1',
     icon: MessageSquare,
     title: 'Free Strategy Call',
-    description: 'We learn how your business runs, where customers wait or drop off, and which tasks an agent should take over first.',
+    description: 'We learn how your business runs, where customers wait or drop off, and where messaging, voice, data, or vision AI will save the most time first.',
     color: 'from-blue-500 to-cyan-500'
   },
   {
     number: '2',
     icon: Cpu,
-    title: 'We Build & Train Your Agent',
-    description: 'We train the agent on your knowledge, connect it to your CRM, calendar, and other tools, and set its tone and guardrails.',
+    title: 'We Build & Train Your AI',
+    description: 'We prepare your data, train the AI on your knowledge, connect it to your CRM, calendar, and other tools, and set its tone and guardrails.',
     color: 'from-purple-500 to-pink-500'
   },
   {
     number: '3',
     icon: Rocket,
     title: 'Test & Go Live',
-    description: 'You review real test conversations and approve them. Then the agent goes live on your chosen channels.',
+    description: 'You review real test conversations, calls, reports, or image results and approve them. Then it goes live on your chosen channels and systems.',
     color: 'from-orange-500 to-red-500'
   },
   {
     number: '4',
     icon: LineChart,
     title: 'Monitor & Improve',
-    description: 'We track results, review conversations, and keep refining the agent so it gets more useful every month.',
+    description: 'We track results, review conversations and outputs, and keep refining your AI so it gets more useful every month.',
     color: 'from-green-500 to-emerald-500'
   }
 ];
@@ -60,7 +60,7 @@ const HowItWorks: React.FC = () => {
             className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto px-4 sm:px-0 leading-relaxed"
             data-testid="text-how-it-works-description"
           >
-            From first call to a live, improving AI agent in four clear steps
+            From first call to live, improving AI in four clear steps
           </p>
         </div>
 
@@ -121,7 +121,7 @@ const HowItWorks: React.FC = () => {
         {/* Call to action */}
         <div className="mt-12 sm:mt-16 text-center">
           <p className="text-base sm:text-lg text-gray-600 mb-6">
-            Most agents go live in about 5 working days.
+            Most messaging and voice agents go live in about 5 working days. Data and vision projects get their own timeline.
           </p>
           <a 
             href={`#${CONTACT_SECTION_ID}`}
