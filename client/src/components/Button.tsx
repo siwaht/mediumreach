@@ -27,11 +27,11 @@ type ButtonProps = ButtonAsButton | ButtonAsAnchor;
 
 const variantStyles: Record<ButtonVariant, string> = {
   primary:
-    'bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 active:from-blue-800 active:to-purple-800 text-white shadow-lg hover:shadow-xl',
+    'bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 active:from-indigo-800 active:to-violet-800 text-white shadow-lg hover:shadow-xl',
   secondary:
     'bg-gray-100 hover:bg-gray-200 active:bg-gray-300 text-gray-800',
   outline:
-    'border-2 border-blue-600 text-blue-600 hover:bg-blue-50 active:bg-blue-100',
+    'border-2 border-indigo-600 text-indigo-600 hover:bg-indigo-50 active:bg-indigo-100',
 };
 
 const sizeStyles: Record<ButtonSize, string> = {

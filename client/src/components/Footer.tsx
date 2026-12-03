@@ -60,15 +60,15 @@ const Footer = () => {
     >
       {/* Background decoration */}
       <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" aria-hidden="true"></div>
-      <div className="absolute top-0 right-0 w-64 h-64 bg-blue-600/10 rounded-full filter blur-3xl" aria-hidden="true"></div>
-      <div className="absolute bottom-0 left-0 w-64 h-64 bg-purple-600/10 rounded-full filter blur-3xl" aria-hidden="true"></div>
+      <div className="absolute top-0 right-0 w-64 h-64 bg-indigo-600/10 rounded-full filter blur-3xl" aria-hidden="true"></div>
+      <div className="absolute bottom-0 left-0 w-64 h-64 bg-violet-600/10 rounded-full filter blur-3xl" aria-hidden="true"></div>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10 md:gap-12 items-start">
           {/* Company Info */}
           <div className="space-y-3 sm:space-y-4">
             <div className="flex items-center">
               <span 
-                className="text-xl sm:text-2xl font-extrabold bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent"
+                className="text-xl sm:text-2xl font-extrabold bg-gradient-to-r from-indigo-400 via-violet-400 to-purple-400 bg-clip-text text-transparent"
                 data-testid="footer-logo"
               >
                 MediumReach
@@ -91,7 +91,7 @@ const Footer = () => {
                   <li key={link.href}>
                     <a 
                       href={link.href} 
-                      className="text-sm sm:text-base text-gray-400 hover:text-transparent hover:bg-gradient-to-r hover:from-blue-400 hover:to-purple-400 hover:bg-clip-text transition-all duration-300 inline-block py-1"
+                      className="text-sm sm:text-base text-gray-400 hover:text-transparent hover:bg-gradient-to-r hover:from-indigo-400 hover:to-violet-400 hover:bg-clip-text transition-all duration-300 inline-block py-1"
                       data-testid={`footer-link-${link.href.slice(1)}`}
                     >
                       {link.label}
@@ -101,7 +101,7 @@ const Footer = () => {
                 <li>
                   <a 
                     href="#contact-form" 
-                    className="text-sm sm:text-base text-gray-400 hover:text-transparent hover:bg-gradient-to-r hover:from-blue-400 hover:to-purple-400 hover:bg-clip-text transition-all duration-300 inline-block py-1"
+                    className="text-sm sm:text-base text-gray-400 hover:text-transparent hover:bg-gradient-to-r hover:from-indigo-400 hover:to-violet-400 hover:bg-clip-text transition-all duration-300 inline-block py-1"
                     data-testid="footer-link-contact"
                   >
                     Contact Us
@@ -111,7 +111,7 @@ const Footer = () => {
                   <button 
                     ref={triggerRef}
                     onClick={() => setShowPrivacyPolicy(true)} 
-                    className="text-sm sm:text-base text-gray-400 hover:text-transparent hover:bg-gradient-to-r hover:from-blue-400 hover:to-purple-400 hover:bg-clip-text transition-all duration-300 py-1 text-left"
+                    className="text-sm sm:text-base text-gray-400 hover:text-transparent hover:bg-gradient-to-r hover:from-indigo-400 hover:to-violet-400 hover:bg-clip-text transition-all duration-300 py-1 text-left"
                     data-testid="button-privacy-policy"
                     aria-label="View privacy policy"
                   >
@@ -257,7 +257,7 @@ const Footer = () => {
                 <h3 className="text-lg sm:text-xl font-semibold mb-2 sm:mb-3">6. Contact</h3>
                 <p className="text-sm sm:text-base text-gray-600">
                   To exercise any of these rights or ask a question about this policy, use the contact form on this page or message us on{' '}
-                  <a href={SOCIAL_LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 underline underline-offset-2">LinkedIn</a>.
+                  <a href={SOCIAL_LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:text-indigo-700 underline underline-offset-2">LinkedIn</a>.
                 </p>
               </section>
 

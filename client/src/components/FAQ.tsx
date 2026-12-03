@@ -90,13 +90,13 @@ const FAQ: React.FC = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
         <div className="text-center mb-12 sm:mb-16">
           <div className="flex justify-center mb-6" aria-hidden="true">
-            <div className="bg-gradient-to-br from-blue-100 to-purple-100 rounded-full p-3">
-              <HelpCircle className="h-8 w-8 text-blue-600" />
+            <div className="bg-gradient-to-br from-indigo-100 to-violet-100 rounded-full p-3">
+              <HelpCircle className="h-8 w-8 text-indigo-600" />
             </div>
           </div>
           <h2 
             id="faq-heading"
-            className="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-4 sm:mb-6 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent"
+            className="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-4 sm:mb-6 bg-gradient-to-r from-indigo-600 via-violet-600 to-purple-600 bg-clip-text text-transparent"
             data-testid="text-faq-title"
           >
             Frequently Asked Questions
@@ -115,7 +115,7 @@ const FAQ: React.FC = () => {
             return (
               <div
                 key={faq.question}
-                className="group bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 hover:border-transparent overflow-hidden"
+                className="group bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 border border-slate-200/70 hover:border-transparent overflow-hidden"
                 data-testid={`faq-item-${index}`}
               >
                 {/* Heading wraps the button: headings are not valid inside <button>. */}
@@ -123,7 +123,7 @@ const FAQ: React.FC = () => {
                   <button
                     type="button"
                     id={`faq-question-${index}`}
-                    className="w-full px-6 py-5 sm:px-8 sm:py-6 text-left flex items-start justify-between gap-4 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 rounded-2xl text-gray-800 group-hover:text-blue-600 transition-colors"
+                    className="w-full px-6 py-5 sm:px-8 sm:py-6 text-left flex items-start justify-between gap-4 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 rounded-2xl text-gray-800 group-hover:text-indigo-600 transition-colors"
                     onClick={() => toggleFAQ(index)}
                     aria-expanded={isOpen}
                     aria-controls={`faq-answer-${index}`}
@@ -131,7 +131,7 @@ const FAQ: React.FC = () => {
                   >
                     <span className="pr-2">{faq.question}</span>
                     <ChevronDown 
-                      className={`h-5 w-5 text-gray-400 group-hover:text-blue-600 transition-all duration-300 flex-shrink-0 ${
+                      className={`h-5 w-5 text-gray-400 group-hover:text-indigo-600 transition-all duration-300 flex-shrink-0 ${
                         isOpen ? 'rotate-180' : ''
                       }`}
                       aria-hidden="true"
@@ -171,7 +171,7 @@ const FAQ: React.FC = () => {
           </p>
           <a 
             href={`#${CONTACT_SECTION_ID}`}
-            className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold rounded-full hover:from-blue-700 hover:to-purple-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
+            className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-semibold rounded-full hover:from-indigo-700 hover:to-violet-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
             data-testid="button-contact-us"
           >
             Talk to Our Team

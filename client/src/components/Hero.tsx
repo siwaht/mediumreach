@@ -25,17 +25,17 @@ const Hero = memo(() => {
       data-testid="hero-section"
     >
       {/* Background decoration */}
-      <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-white to-purple-50 -z-10" aria-hidden="true"></div>
-      <div className="absolute top-0 left-0 w-72 h-72 bg-purple-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob" aria-hidden="true"></div>
-      <div className="absolute top-0 right-0 w-72 h-72 bg-yellow-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000" aria-hidden="true"></div>
-      <div className="absolute bottom-0 left-1/2 w-72 h-72 bg-pink-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-4000" aria-hidden="true"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-indigo-50/80 via-white to-violet-50/70 -z-10" aria-hidden="true"></div>
+      <div className="absolute top-0 left-0 w-72 h-72 bg-violet-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob" aria-hidden="true"></div>
+      <div className="absolute top-0 right-0 w-72 h-72 bg-cyan-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000" aria-hidden="true"></div>
+      <div className="absolute bottom-0 left-1/2 w-72 h-72 bg-indigo-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-4000" aria-hidden="true"></div>
       
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
         <div className="flex flex-col md:flex-row items-center gap-8 md:gap-0">
           <div className="md:w-1/2 md:pr-12 text-center md:text-left">
             <h1 
               id="hero-heading"
-              className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-4 sm:mb-6 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent animate-gradient bg-300% slide-up"
+              className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-4 sm:mb-6 bg-gradient-to-r from-indigo-600 via-violet-600 to-purple-600 bg-clip-text text-transparent animate-gradient bg-300% slide-up"
               data-testid="text-hero-title"
             >
               AI Agents That Talk, Listen, and See for Your Business
@@ -50,17 +50,17 @@ const Hero = memo(() => {
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center md:justify-start">
               <a 
                 href="#contact-form" 
-                className="relative bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold px-6 sm:px-8 py-3.5 rounded-full text-center transition-all duration-300 shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 min-h-[48px] flex items-center justify-center overflow-hidden group slide-up"
+                className="relative bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 text-white font-semibold px-6 sm:px-8 py-3.5 rounded-full text-center transition-all duration-300 shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 min-h-[48px] flex items-center justify-center overflow-hidden group slide-up"
                 data-testid="button-get-started"
                 style={{ animationDelay: '0.2s' }}
               >
                 <span className="relative z-10">Book a Free Strategy Call</span>
                 <span className="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity duration-300" aria-hidden="true"></span>
-                <span className="absolute -inset-1 bg-gradient-to-r from-purple-600 to-pink-600 rounded-full blur opacity-30 group-hover:opacity-50 transition-opacity duration-300 -z-10" aria-hidden="true"></span>
+                <span className="absolute -inset-1 bg-gradient-to-r from-violet-600 to-purple-600 rounded-full blur opacity-30 group-hover:opacity-50 transition-opacity duration-300 -z-10" aria-hidden="true"></span>
               </a>
               <a 
                 href="#how-it-works" 
-                className="relative border-2 border-gray-300 hover:border-transparent bg-white hover:bg-gradient-to-r hover:from-blue-50 hover:to-purple-50 text-gray-700 hover:text-blue-600 font-semibold px-6 sm:px-8 py-3.5 rounded-full text-center transition-all duration-300 min-h-[48px] flex items-center justify-center shadow-md hover:shadow-xl hover:scale-105 active:scale-95 group slide-up"
+                className="relative border-2 border-gray-300 hover:border-transparent bg-white hover:bg-gradient-to-r hover:from-indigo-50 hover:to-violet-50 text-gray-700 hover:text-indigo-600 font-semibold px-6 sm:px-8 py-3.5 rounded-full text-center transition-all duration-300 min-h-[48px] flex items-center justify-center shadow-md hover:shadow-xl hover:scale-105 active:scale-95 group slide-up"
                 data-testid="button-learn-more"
                 style={{ animationDelay: '0.3s' }}
               >
@@ -122,7 +122,7 @@ const Hero = memo(() => {
                               <div
                                 className={`max-w-[80%] p-2 sm:p-3 rounded-xl sm:rounded-2xl shadow-md ${
                                   message.type === 'user'
-                                    ? 'bg-gradient-to-r from-blue-600 to-blue-500 text-white rounded-br-none'
+                                    ? 'bg-gradient-to-r from-indigo-600 to-violet-500 text-white rounded-br-none'
                                     : 'bg-gradient-to-r from-gray-100 to-gray-50 text-gray-800 rounded-bl-none border border-gray-200'
                                 }`}
                               >
@@ -138,7 +138,7 @@ const Hero = memo(() => {
                           <div className="bg-white/90 backdrop-blur-sm rounded-full p-2 sm:p-3 flex items-center shadow-lg border border-gray-200">
                             <span className="flex-1 text-xs sm:text-sm text-gray-400 select-none">Type a message...</span>
                             <span
-                              className="ml-2 bg-gradient-to-br from-blue-500 via-blue-600 to-purple-600 text-white rounded-full p-2 sm:p-2.5 shadow-lg relative overflow-hidden flex items-center justify-center"
+                              className="ml-2 bg-gradient-to-br from-indigo-500 via-violet-600 to-purple-600 text-white rounded-full p-2 sm:p-2.5 shadow-lg relative overflow-hidden flex items-center justify-center"
                             >
                               <svg className="w-4 h-4 sm:w-5 sm:h-5 relative z-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                                 <path strokeLinecap="round" strokeLinejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
@@ -153,8 +153,8 @@ const Hero = memo(() => {
               </motion.div>
               
               {/* Background Effects */}
-              <div className="absolute -bottom-2 -right-2 sm:-bottom-4 sm:-right-4 w-full h-[95%] bg-gradient-to-br from-blue-100 via-purple-100 to-pink-100 rounded-2xl sm:rounded-3xl shadow-2xl -z-10 transform -rotate-3 hidden sm:block"></div>
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-gradient-to-r from-blue-400/20 via-purple-400/20 to-pink-400/20 rounded-full blur-3xl -z-20"></div>
+              <div className="absolute -bottom-2 -right-2 sm:-bottom-4 sm:-right-4 w-full h-[95%] bg-gradient-to-br from-indigo-100 via-violet-100 to-purple-100 rounded-2xl sm:rounded-3xl shadow-2xl -z-10 transform -rotate-3 hidden sm:block"></div>
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-gradient-to-r from-indigo-400/20 via-violet-400/20 to-purple-400/20 rounded-full blur-3xl -z-20"></div>
             </div>
           </div>
         </div>

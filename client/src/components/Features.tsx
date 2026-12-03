@@ -21,7 +21,7 @@ const features = [
     icon: Plug,
     title: 'Takes Real Actions',
     description:
-      'Beyond answering questions, it books appointments, creates CRM records, checks orders, files what it reads from documents and images, and triggers workflows in your tools.',
+      'Beyond answering questions, it books appointments, creates CRM records, checks orders, files what it reads from documents and images, and triggers workflows in your tools through APIs and MCP.',
     color: 'from-purple-500 to-pink-500',
   },
   {
@@ -66,7 +66,7 @@ const Features: React.FC = () => {
         <div className="text-center mb-12 sm:mb-16">
           <h2
             id="features-heading"
-            className="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-4 sm:mb-6 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent"
+            className="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-4 sm:mb-6 bg-gradient-to-r from-indigo-600 via-violet-600 to-purple-600 bg-clip-text text-transparent"
             data-testid="text-features-title"
           >
             What Every MediumReach Solution Includes
@@ -75,7 +75,7 @@ const Features: React.FC = () => {
             className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto px-4 sm:px-0 leading-relaxed"
             data-testid="text-features-description"
           >
-            We build production-ready AI, not demos. Messaging, voice, data, and vision projects are all set up, connected, and looked after by our team.
+            We build production-ready agentic AI, not demos. Messaging, voice, data, and vision projects are all set up, connected, and looked after by our team.
           </p>
         </div>
 
@@ -89,7 +89,7 @@ const Features: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.08 }}
-                className="group bg-white rounded-2xl p-5 sm:p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-transparent hover:-translate-y-1 relative overflow-hidden"
+                className="group bg-white rounded-2xl p-5 sm:p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-slate-200/70 hover:border-transparent hover:-translate-y-1 relative overflow-hidden"
                 data-testid={`feature-card-${index}`}
                 aria-labelledby={`feature-title-${index}`}
               >
@@ -101,7 +101,7 @@ const Features: React.FC = () => {
                 </div>
                 <h3
                   id={`feature-title-${index}`}
-                  className="text-lg sm:text-xl font-bold text-gray-800 mb-2 sm:mb-3 group-hover:text-blue-600 transition-colors duration-300"
+                  className="text-lg sm:text-xl font-bold text-gray-800 mb-2 sm:mb-3 group-hover:text-indigo-600 transition-colors duration-300"
                   data-testid={`text-feature-title-${index}`}
                 >
                   {feature.title}
