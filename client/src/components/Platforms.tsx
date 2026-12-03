@@ -7,11 +7,11 @@ const services = [
     name: 'Messaging AI Agents',
     icon: <MessageCircle className="h-8 w-8" />,
     description:
-      'Personal, one-to-one conversations with every customer on the apps they already use. One agent remembers each customer across every channel.',
+      'Personal, one-to-one conversations on the apps your customers already use. Agentic flows qualify, book, and take payment in-chat, with one memory across every channel.',
     channels: ['WhatsApp', 'Instagram', 'Messenger', 'Telegram', 'RCS & SMS', 'Website chat'],
     points: [
       'Replies in seconds to DMs, comments, and story replies',
-      'Personalised follow-ups, reminders, and opt-in campaigns',
+      'Follow-ups, reminders, and opt-in campaigns that finish the task',
       'In-chat catalogues, bookings, and payments',
       'Understands voice notes, photos, and documents customers send',
     ],
@@ -22,12 +22,12 @@ const services = [
     name: 'Voice AI Agents',
     icon: <Phone className="h-8 w-8" />,
     description:
-      'Natural, real-time voice agents that answer and make calls, then follow up by message so nothing gets lost between a call and a chat.',
+      'Real-time, human-like voice agents that answer and make calls, handle interruptions naturally, and follow up by message so nothing gets lost between a call and a chat.',
     channels: ['Phone lines', 'WhatsApp calls', 'Web voice', 'Call + message'],
     points: [
       'Inbound reception, bookings, and order taking, 24/7',
       'Outbound reminders, lead follow-up, and surveys',
-      'Handles interruptions and switches languages mid-call',
+      'Low-latency, natural speech with mid-call language switching',
       'Sends a WhatsApp or SMS summary after every call',
     ],
     color: 'bg-indigo-500',
@@ -37,11 +37,11 @@ const services = [
     name: 'Data & Analytics for AI',
     icon: <BarChart3 className="h-8 w-8" />,
     description:
-      'Most AI projects fail on messy data. We get your data AI-ready and turn every conversation and record into answers you can act on.',
-    channels: ['AI-ready data', 'Knowledge bases', 'Ask-your-data', 'Conversation insights'],
+      'Agents are only as good as their context. We make your data AI-ready and give every agent reliable knowledge, memory, and answers you can act on.',
+    channels: ['AI-ready data', 'Knowledge bases (RAG)', 'Agent memory', 'Conversation insights'],
     points: [
       'Clean, structure, and connect data from your CRM, files, and tools',
-      'Private knowledge bases (RAG) so agents answer from your facts',
+      'Private RAG knowledge bases so agents answer from your facts',
       'Ask questions about your business in plain language and get charts back',
       'Intent, sentiment, and lead trends across every chat and call',
     ],
@@ -52,7 +52,7 @@ const services = [
     name: 'Vision AI',
     icon: <ScanEye className="h-8 w-8" />,
     description:
-      'AI that reads documents, understands images, and watches video, then takes the next step: raising a ticket, updating a record, or alerting your team.',
+      'Multimodal agents that read documents, understand images, and watch video, then take the next step: raising a ticket, updating a record, or alerting your team.',
     channels: ['Document AI', 'Image understanding', 'Video analytics', 'Visual inspection'],
     points: [
       'Extract data from invoices, IDs, receipts, and forms',
@@ -67,14 +67,14 @@ const services = [
 
 const extras = [
   {
-    name: 'Workflow Automation Agents',
+    name: 'Agentic Workflow Automation',
     icon: Zap,
-    description: 'Background agents that update your CRM, chase leads, and route tasks between your tools.',
+    description: 'Background agents that plan, use your tools, and finish multi-step work: updating your CRM, chasing leads, and routing tasks.',
   },
   {
     name: 'Custom AI Agents',
     icon: Settings,
-    description: 'Internal assistants or a process unique to your business, designed around how you work.',
+    description: 'Internal copilots, multi-agent teams, or a process unique to your business, designed around how you work.',
   },
 ];
 
@@ -90,16 +90,16 @@ const Platforms = () => {
         <div className="text-center mb-12 sm:mb-16">
           <h2 
             id="platforms-heading"
-            className="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-4 sm:mb-6 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent"
+            className="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-4 sm:mb-6 bg-gradient-to-r from-indigo-600 via-violet-600 to-purple-600 bg-clip-text text-transparent"
             data-testid="text-platforms-title"
           >
-            AI for Messaging, Voice, Data, and Vision
+            Agentic AI for Messaging, Voice, Data, and Vision
           </h2>
           <p 
             className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto px-4 sm:px-0"
             data-testid="text-platforms-description"
           >
-            Agents that talk to your customers on every channel, see what they send, and learn from your data. One knowledge base and one customer history behind all of it.
+            Agents that don't just reply — they reason, use your tools, and finish the job. Messaging, voice, data, and vision on one knowledge base and one customer history.
           </p>
         </div>
 
@@ -111,11 +111,11 @@ const Platforms = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="group bg-white rounded-2xl p-5 sm:p-7 shadow-xl hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-transparent hover:-translate-y-1 relative overflow-hidden"
+              className="group bg-white rounded-2xl p-5 sm:p-7 shadow-xl hover:shadow-2xl transition-all duration-300 border border-slate-200/70 hover:border-transparent hover:-translate-y-1 relative overflow-hidden"
               data-testid={`platform-card-${index}`}
               aria-labelledby={`platform-title-${index}`}
             >
-              <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-blue-500/5 to-purple-500/5 rounded-full -mr-12 -mt-12 group-hover:scale-150 transition-transform duration-500" aria-hidden="true"></div>
+              <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-indigo-500/5 to-violet-500/5 rounded-full -mr-12 -mt-12 group-hover:scale-150 transition-transform duration-500" aria-hidden="true"></div>
               <div className="flex items-center gap-4 mb-4 relative z-10">
                 <div 
                   className={`${service.color} w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center text-white shadow-lg group-hover:scale-110 transition-transform duration-300 flex-shrink-0`}
@@ -165,10 +165,10 @@ const Platforms = () => {
             return (
               <div
                 key={extra.name}
-                className="flex items-start gap-4 bg-white rounded-2xl p-5 shadow-md border border-gray-100"
+                className="flex items-start gap-4 bg-white rounded-2xl p-5 shadow-md border border-slate-200/70"
                 data-testid={`platform-extra-${extra.name.toLowerCase().replace(/\s+/g, '-')}`}
               >
-                <div className="bg-gradient-to-br from-blue-500 to-purple-500 w-10 h-10 rounded-xl flex items-center justify-center text-white flex-shrink-0" aria-hidden="true">
+                <div className="bg-gradient-to-br from-indigo-500 to-violet-500 w-10 h-10 rounded-xl flex items-center justify-center text-white flex-shrink-0" aria-hidden="true">
                   <Icon className="h-5 w-5" />
                 </div>
                 <div>

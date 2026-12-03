@@ -51,7 +51,7 @@ const HowItWorks: React.FC = () => {
         <div className="text-center mb-12 sm:mb-16">
           <h2 
             id="how-it-works-heading"
-            className="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-4 sm:mb-6 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent"
+            className="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-4 sm:mb-6 bg-gradient-to-r from-indigo-600 via-violet-600 to-purple-600 bg-clip-text text-transparent"
             data-testid="text-how-it-works-title"
           >
             How It Works
@@ -66,7 +66,7 @@ const HowItWorks: React.FC = () => {
 
         <div className="relative max-w-6xl mx-auto">
           {/* Connection line for desktop */}
-          <div className="hidden lg:block absolute top-1/2 left-0 right-0 h-0.5 bg-gradient-to-r from-blue-200 via-purple-200 to-pink-200 -translate-y-1/2 z-0" aria-hidden="true"></div>
+          <div className="hidden lg:block absolute top-1/2 left-0 right-0 h-0.5 bg-gradient-to-r from-indigo-200 via-violet-200 to-purple-200 -translate-y-1/2 z-0" aria-hidden="true"></div>
           
           <ol className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-4 relative">
             {steps.map((step, index) => {
@@ -84,7 +84,7 @@ const HowItWorks: React.FC = () => {
                     </div>
                   )}
                   
-                  <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-transparent relative z-10 h-full group-hover:-translate-y-2">
+                  <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-slate-200/70 hover:border-transparent relative z-10 h-full group-hover:-translate-y-2">
                     {/* Step number */}
                     <div className="flex justify-center mb-6">
                       <div className={`relative w-20 h-20 bg-gradient-to-br ${step.color} rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform duration-300`}>
@@ -95,12 +95,12 @@ const HowItWorks: React.FC = () => {
                     
                     {/* Icon */}
                     <div className="flex justify-center mb-4" aria-hidden="true">
-                      <Icon className="h-8 w-8 text-gray-600 group-hover:text-blue-600 transition-colors duration-300" />
+                      <Icon className="h-8 w-8 text-gray-600 group-hover:text-indigo-600 transition-colors duration-300" />
                     </div>
                     
                     {/* Content */}
                     <h3 
-                      className="text-lg sm:text-xl font-bold text-gray-800 mb-3 text-center group-hover:text-blue-600 transition-colors duration-300"
+                      className="text-lg sm:text-xl font-bold text-gray-800 mb-3 text-center group-hover:text-indigo-600 transition-colors duration-300"
                       data-testid={`text-step-title-${index}`}
                     >
                       {step.title}
@@ -125,7 +125,7 @@ const HowItWorks: React.FC = () => {
           </p>
           <a 
             href={`#${CONTACT_SECTION_ID}`}
-            className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold rounded-full hover:from-blue-700 hover:to-purple-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 text-base sm:text-lg"
+            className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-semibold rounded-full hover:from-indigo-700 hover:to-violet-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 text-base sm:text-lg"
             data-testid="button-start-project"
           >
             Start Your Project

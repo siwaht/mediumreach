@@ -17,7 +17,7 @@ const VoiceAI = () => {
   return (
     <section 
       id="voice-ai"
-      className="py-16 sm:py-20 md:py-24 bg-gradient-to-br from-blue-600 via-purple-600 to-pink-600 relative overflow-hidden"
+      className="py-16 sm:py-20 md:py-24 bg-gradient-to-br from-indigo-600 via-violet-600 to-purple-700 relative overflow-hidden"
       aria-labelledby="voiceai-heading"
       data-testid="voiceai-section"
     >
@@ -74,7 +74,7 @@ const VoiceAI = () => {
 
               <a 
                 href="#contact-form" 
-                className="inline-flex items-center bg-white hover:bg-gradient-to-r hover:from-white hover:to-yellow-50 text-purple-600 hover:text-purple-700 font-bold px-4 sm:px-6 py-2.5 rounded-full transition-all duration-300 shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 text-sm sm:text-base min-h-[44px]"
+                className="inline-flex items-center bg-white hover:bg-gradient-to-r hover:from-white hover:to-yellow-50 text-violet-600 hover:text-violet-700 font-bold px-4 sm:px-6 py-2.5 rounded-full transition-all duration-300 shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 text-sm sm:text-base min-h-[44px]"
                 data-testid="button-discuss-voiceai"
               >
                 <Phone className="h-3 sm:h-4 w-3 sm:w-4 mr-2" aria-hidden="true" />

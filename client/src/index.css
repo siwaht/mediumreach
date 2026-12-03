@@ -55,7 +55,12 @@
   
   /* Focus styles for better keyboard navigation */
   *:focus-visible {
-    @apply outline outline-2 outline-offset-2 outline-blue-600;
+    @apply outline outline-2 outline-offset-2 outline-indigo-600;
+  }
+
+  /* Text selection tint that matches the refined palette */
+  ::selection {
+    @apply bg-indigo-100 text-indigo-900;
   }
 }
 

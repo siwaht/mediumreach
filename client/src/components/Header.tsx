@@ -61,7 +61,7 @@ const Header = memo(() => {
               data-testid="logo-home"
             >
               <span className="text-2xl sm:text-3xl font-bold">
-                <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent hover:scale-105 transition-transform duration-300 inline-block font-extrabold tracking-tight">
+                <span className="bg-gradient-to-r from-indigo-600 via-violet-600 to-purple-600 bg-clip-text text-transparent hover:scale-105 transition-transform duration-300 inline-block font-extrabold tracking-tight">
                   MediumReach
                 </span>
               </span>
@@ -74,7 +74,7 @@ const Header = memo(() => {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-300 flex items-center"
+                className="text-gray-700 hover:text-indigo-600 font-medium transition-colors duration-300 flex items-center"
                 data-testid={`nav-link-${link.href.slice(1)}`}
               >
                 {link.label}
@@ -82,7 +82,7 @@ const Header = memo(() => {
             ))}
             <a 
               href="#contact-form" 
-              className="relative bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 active:from-blue-800 active:to-purple-800 text-white px-6 py-2.5 rounded-full font-medium transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105 active:scale-95 overflow-hidden group flex items-center"
+              className="relative bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 active:from-indigo-800 active:to-violet-800 text-white px-6 py-2.5 rounded-full font-medium transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105 active:scale-95 overflow-hidden group flex items-center"
               data-testid="nav-contact-desktop"
             >
               <span className="relative z-10">Book a Free Call</span>
@@ -121,7 +121,7 @@ const Header = memo(() => {
                 key={link.href}
                 href={link.href}
                 onClick={closeMenu}
-                className="text-gray-700 hover:text-blue-600 hover:bg-gray-50 font-medium px-4 py-3 rounded-xl transition-colors duration-300"
+                className="text-gray-700 hover:text-indigo-600 hover:bg-gray-50 font-medium px-4 py-3 rounded-xl transition-colors duration-300"
                 data-testid={`nav-link-mobile-${link.href.slice(1)}`}
               >
                 {link.label}
@@ -129,7 +129,7 @@ const Header = memo(() => {
             ))}
             <a 
               href="#contact-form" 
-              className="mt-2 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 active:from-blue-800 active:to-purple-800 text-white px-6 py-3 rounded-full font-medium transition-all duration-300 inline-block text-center shadow-lg hover:shadow-xl hover:scale-105 active:scale-95"
+              className="mt-2 bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 active:from-indigo-800 active:to-violet-800 text-white px-6 py-3 rounded-full font-medium transition-all duration-300 inline-block text-center shadow-lg hover:shadow-xl hover:scale-105 active:scale-95"
               onClick={closeMenu}
               data-testid="nav-contact-mobile"
             >
