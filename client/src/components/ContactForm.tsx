@@ -57,13 +57,12 @@ const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 /** Errors that retrying won't fix (e.g. the webhook rejected the payload). */
 class NonRetryableError extends Error {}
 
-async function postToNetlify(data: FormData): Promise<void> {
+async function postToWorker(data: FormData): Promise<void> {
   const controller = new AbortController();
   const timeoutId = setTimeout(() => controller.abort(), REQUEST_TIMEOUT);
 
   try {
     const body = new URLSearchParams({
-      'form-name': 'contact',
       name: data.name.trim(),
       email: data.email.trim(),
       company: data.company.trim(),
@@ -71,7 +70,7 @@ async function postToNetlify(data: FormData): Promise<void> {
       'bot-field': '',
     });
 
-    const response = await fetch('/', {
+    const response = await fetch('/api/contact', {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
       signal: controller.signal,
@@ -129,7 +128,7 @@ const ContactForm = () => {
     const data = state.data;
     for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
       try {
-        await postToNetlify(data);
+        await postToWorker(data);
         dispatch({ type: 'SUBMIT_SUCCESS' });
         return;
       } catch (error) {
