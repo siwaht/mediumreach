@@ -1,6 +1,6 @@
 import React, { useReducer, useCallback, useRef } from 'react';
 import { Send, CheckCircle, AlertCircle } from 'lucide-react';
-import { SOCIAL_LINKS, WEBHOOK_URL } from '../lib/constants';
+import { SOCIAL_LINKS } from '../lib/constants';
 
 interface FormData {
   name: string;
@@ -57,27 +57,29 @@ const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 /** Errors that retrying won't fix (e.g. the webhook rejected the payload). */
 class NonRetryableError extends Error {}
 
-async function postToWebhook(data: FormData): Promise<void> {
+async function postToNetlify(data: FormData): Promise<void> {
   const controller = new AbortController();
   const timeoutId = setTimeout(() => controller.abort(), REQUEST_TIMEOUT);
 
   try {
-    const response = await fetch(WEBHOOK_URL, {
+    const body = new URLSearchParams({
+      'form-name': 'contact',
+      name: data.name.trim(),
+      email: data.email.trim(),
+      company: data.company.trim(),
+      message: data.message.trim(),
+      'bot-field': '',
+    });
+
+    const response = await fetch('/', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
       signal: controller.signal,
-      body: JSON.stringify({
-        name: data.name.trim(),
-        email: data.email.trim(),
-        company: data.company.trim(),
-        message: data.message.trim(),
-        timestamp: new Date().toISOString(),
-      }),
+      body: body.toString(),
     });
 
     if (!response.ok) {
       const message = 'We couldn\'t send your message';
-      // 4xx responses won't succeed on retry; 5xx and network errors might.
       throw response.status >= 400 && response.status < 500
         ? new NonRetryableError(message)
         : new Error(message);
@@ -127,7 +129,7 @@ const ContactForm = () => {
     const data = state.data;
     for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
       try {
-        await postToWebhook(data);
+        await postToNetlify(data);
         dispatch({ type: 'SUBMIT_SUCCESS' });
         return;
       } catch (error) {
